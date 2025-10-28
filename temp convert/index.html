@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my website    </title>
+    <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+   
+    <FORm>
+
+        <h1>Temperature Conversion</h1>
+        <input type="number" value="0"  id="tb"><br>
+
+        <input type="radio" id="toF" name="unit">
+        <label for="toF">Celsius ➡️ Fehrenheit</label><br>
+
+        <input type="radio" id="toC" name="unit">
+        <label for="toC">Fehrenheit ➡️ Celsius</label><br>
+
+        <button type="button" onclick="convert()">Submit</button>
+        <p id="result"> </p>
+
+
+    </FORm>
+   
+   
+   <script src="index.js"></script>
+</body>
+</html>

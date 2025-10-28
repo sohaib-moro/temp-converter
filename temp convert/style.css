@@ -1,0 +1,49 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 2em;
+    text-align: center;
+    background-color: rgb(193, 222, 224);
+
+}
+form{
+    width: 50%; 
+    background-color: hsla(268, 84%, 63%, 0.61);
+    margin: auto;
+    padding: 30px 30px;
+    border-radius: 20px;
+    box-shadow: 10px 10px 20px rgb(22, 7, 63);
+    
+}
+#tb{
+    width: 50%;
+    font-size: 2em;
+    text-align: center;
+    border: 3px solid;
+    border-radius: 5px;
+    margin: 40px;
+}
+h1{
+    color: rgb(155, 32, 32);
+}
+label{
+    
+     font-weight: bold;
+
+}
+button{
+    margin-top: 30px;
+    font-size: 1.1em;
+    padding: 20px;
+    border-radius: 20px;
+    background-color: rgba(36, 34, 34, 0.74);
+    color: white;
+    border: none;
+}
+button:hover{
+    background-color: rgb(34, 18, 18);
+
+}
+#result{
+    font-weight: 800;
+    
+}
